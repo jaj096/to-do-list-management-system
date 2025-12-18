@@ -1,0 +1,6 @@
+todolist/enums/Priority.class
+todolist/interfaces/Displayable.class
+todolist/enums/Status.class
+todolist/models/TimedTask.class
+todolist/models/Task.class
+todolist/Main.class
